@@ -1,0 +1,4 @@
+# finalstumper
+
+## USAGE
+`./finalstumper`
