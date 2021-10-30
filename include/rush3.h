@@ -8,4 +8,7 @@
 #ifndef RUSH3_H_
     #define RUSH3_H_
 
+    #define BUFF_SIZE 1024
+
+int rush3(char *square);
 #endif /* !RUSH3_H_ */

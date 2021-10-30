@@ -5,9 +5,22 @@
 ** main
 */
 
-#include "main.h"
+#include <unistd.h>
+#include "rush3.h"
 
-int main(int ac, char *av[])
+int main()
 {
-    return rush3();
+    char buff[BUFF_SIZE + 1];
+    int offset = 0;
+    int len;
+
+    do {
+        len = read(0 , buff + offset , BUFF_SIZE - offset);
+        offset += len;
+    } while (len > 0);
+    buff[offset] = '\0';
+    if (len < 0)
+        return 84;
+    rush3(buff);
+    return 0;
 }
