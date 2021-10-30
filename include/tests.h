@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2021
-** finalstumper
+** rush3
 ** File description:
 ** tests
 */
@@ -11,6 +11,6 @@
     #include <criterion/criterion.h>
     #include <criterion/redirect.h>
 
-int finalstumper(void);
+int rush3(void);
 
 #endif /* !TESTS_H_ */

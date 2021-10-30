@@ -1,6 +1,6 @@
 ##
 ## EPITECH PROJECT, 2021
-## finalstumper
+## rush3
 ## File description:
 ## Makefile
 ##
@@ -16,9 +16,9 @@ TLIBS	=	-lm -lcriterion
 
 MAKELIB	=	$(MAKE) -C $(LIB_DIR)/my
 
-SRC		=	src/finalstumper.c
+SRC		=	src/rush3.c
 
-TESTS	=	tests/test_finalstumper.c
+TESTS	=	tests/test_rush3.c
 TESTS	+=	tests/lib/test_my_compute_power_rec.c	\
 			tests/lib/test_my_compute_square_root.c	\
 			tests/lib/test_my_getnbr.c				\
@@ -44,7 +44,7 @@ OBJ		=	$(SRC:.c=.o)
 TOBJ	=	$(TESTS:.c=.o)
 
 LIB		=	$(LIBDIR)/libmy.a
-NAME	=	finalstumper
+NAME	=	rush3
 
 TNAME	=	unit_test
 

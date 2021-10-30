@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2021
-** finalstumper
+** rush3
 ** File description:
 ** main
 */
@@ -9,5 +9,5 @@
 
 int main(int ac, char *av[])
 {
-    return finalstumper();
+    return rush3();
 }

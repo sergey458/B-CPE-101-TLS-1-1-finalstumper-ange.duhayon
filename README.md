@@ -1,4 +1,4 @@
-# finalstumper
+# rush3
 
 ## USAGE
-`./finalstumper`
+`./rush3`

@@ -1,14 +1,14 @@
 /*
 ** EPITECH PROJECT, 2021
-** finalstumper
+** rush3
 ** File description:
-** finalstumper
+** rush3
 */
 
 #include "my.h"
-#include "finalstumper.h"
+#include "rush3.h"
 
-int finalstumper(void)
+int rush3(void)
 {
     return 0;
 }
