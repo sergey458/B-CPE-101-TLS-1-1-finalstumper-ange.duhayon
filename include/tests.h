@@ -11,6 +11,6 @@
     #include <criterion/criterion.h>
     #include <criterion/redirect.h>
 
-int rush3(void);
+int rush3(char *square);
 
 #endif /* !TESTS_H_ */

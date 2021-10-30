@@ -7,12 +7,15 @@
 
 #include "my.h"
 
-void draw_line(int x, char a, char b, char c)
+int draw_line(char *str, int x, char *chars)
 {
-    my_putchar(a);
-    for (int i = 2; i < x; i++)
-        my_putchar(b);
+    int i = 0;
+
+    str[i++] = chars[0];
+    for (int j = 2; j < x; j++)
+        str[i++] = chars[1];
     if (x > 1)
-        my_putchar(c);
-    my_putchar('\n');
+        str[i++] = chars[2];
+    str[i++] = '\n';
+    return i;
 }
