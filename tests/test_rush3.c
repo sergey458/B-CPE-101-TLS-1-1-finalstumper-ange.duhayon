@@ -7,18 +7,6 @@
 
 #include "tests.h"
 
-Test(test_rush3, rush1_1_4_4, .init=cr_redirect_stdout)
-{
-    char square[] =
-        "o--o\n"
-        "|  |\n"
-        "|  |\n"
-        "o--o\n";
-
-    rush3(square);
-    cr_assert_stdout_eq_str("[rush1-1] 4 4\n");
-}
-
 Test(test_rush3, rush1_2_3_4, .init=cr_redirect_stdout)
 {
     char square[] =
@@ -56,6 +44,14 @@ Test(test_rush3, wrong_rush1_2_3_4, .init=cr_redirect_stdout)
         "* *\n"
         "* /\n"
         "\\*/\n";
+
+    rush3(square);
+    cr_assert_stdout_eq_str("none\n");
+}
+
+Test(test_rush3, empty_string, .init=cr_redirect_stdout)
+{
+    char square[] = "";
 
     rush3(square);
     cr_assert_stdout_eq_str("none\n");

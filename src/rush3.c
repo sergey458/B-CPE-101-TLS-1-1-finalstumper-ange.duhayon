@@ -15,7 +15,6 @@ static int print_rush1(int rush_nb, int width, int height, int printed)
     if (printed)
         my_putstr(" || ");
     my_printf("[rush1-%d] %d %d", rush_nb, width, height);
-    printed = 1;
     return 1;
 }
 
@@ -47,7 +46,7 @@ int rush3(char *square)
         {&rush11, &rush12, &rush13, &rush14, &rush15};
     char *tmp;
 
-    for (int i = 0; i < 5; i++) {
+    for (size_t i = 0; i < sizeof rush1 / sizeof *rush1; i++) {
         tmp = rush1[i](width, height);
         if (!my_strcmp(square, tmp))
             printed = print_rush1(i + 1, width, height, printed);

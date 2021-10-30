@@ -10,12 +10,12 @@
 
 int main()
 {
-    char buff[BUFF_SIZE + 1];
+    char buff[BUFF_SIZE];
     int offset = 0;
     int len;
 
     do {
-        len = read(0 , buff + offset , BUFF_SIZE - offset);
+        len = read(STDIN_FILENO, buff + offset, BUFF_SIZE - offset);
         offset += len;
     } while (len > 0);
     buff[offset] = '\0';
