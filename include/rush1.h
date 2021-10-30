@@ -8,6 +8,7 @@
 #ifndef RUSH1_H_
     #define RUSH1_H_
 
+char *alloc_square(int x, int y);
 int draw_line(char *str, int x, char *chars);
 char *rush11(int x, int y);
 char *rush12(int x, int y);

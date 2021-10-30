@@ -16,9 +16,9 @@ TLIBS	=	-lm -lcriterion
 
 MAKELIB	=	$(MAKE) -C $(LIB_DIR)/my
 
-SRC		=	src/rush3.c		\
-			src/rush1.c		\
-			src/draw_line.c
+SRC		=	src/rush3.c			\
+			src/rush1.c			\
+			src/rush1_utils.c
 
 TESTS	=	tests/test_rush3.c
 TESTS	+=	tests/lib/test_my_compute_power_rec.c	\
